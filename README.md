@@ -25,9 +25,9 @@ Official web platform and full-stack CRM for **SkyLine Digital Agency** (`Indore
    - Real-time **Gemini 3.8 Live Voice** WebSocket session (`/ws/ai-live` via `gemini-3.8-live`) with instant WhatsApp & Direct Call human fallback actions.
 
 4. **Official Contact & Smart Routing**
-   - **Official Email**: `skylinedigital@gmail.com`
-   - **Primary WhatsApp Desk (Sachin Sahu — Co-Founder & Lead Architect)**: `+91 89591 44686` (`https://wa.me/918959144686`)
-   - **Direct Voice Call & Co-Founder WhatsApp (Aashif Khan — Co-Founder & Lead Architect)**: `+91 86430 02478` (`tel:+918643002478` & `https://wa.me/918643002478`)
+   - **Official Email**: `agencyskylinedigital@gmail.com`
+   - **Sachin Sahu —Founder & Lead Architect**: `@sachinsahu164` 
+   - **Aashif Khan — Co-Founder & Lead Architect)**: `@0xAashif`
    - **Location**: `Indore, Bhopal, Madhya Pradesh, India`
 
 ---
